@@ -1,0 +1,47 @@
+# Phishing Detection System - Blacklist
+# This file contains known phishing domains
+# Lines starting with # are comments
+
+# Fake PayPal domains
+paypa1.com
+paypal-secure.com
+paypal-verification.com
+secure-paypal.net
+paypal-update.org
+
+# Fake banking domains
+chase-secure.com
+wellsfargo-online.net
+bankofamerica-secure.org
+citibank-verify.com
+
+# Fake tech company domains
+microsoft-update.net
+apple-security.org
+google-verify.com
+amazon-security.net
+facebook-security.com
+
+# Generic phishing patterns
+secure-login.net
+account-verification.org
+urgent-security-alert.com
+suspended-account.net
+verify-identity.org
+security-alert.net
+account-locked.com
+immediate-action-required.org
+
+# URL shortener abuse (examples)
+bit.ly/phish123
+tinyurl.com/scam456
+
+# Cryptocurrency scams
+bitcoin-generator.net
+free-crypto.org
+crypto-giveaway.com
+
+# Fake shopping sites
+amazone.com
+amazom.com
+amazon-deals.net
